@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>台北浮島漫遊 - p5.js & Three.js</title>
+  <!-- 引入 p5.js 核心函式庫 -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.9.0/p5.min.js"></script>
+  <!-- 引入 Three.js 核心函式庫 -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <style>
+    /* 消除網頁預設邊距並隱藏捲軸 */
+    body { margin: 0; padding: 0; overflow: hidden; background-color: #aee2ff; }
+    /* 讓 Three.js 與 p5.js 畫布重疊對齊 */
+    canvas { position: absolute; top: 0; left: 0; }
+  </style>
+</head>
+<body>
+  <!-- 先載入 3D 場景邏輯 -->
+  <script src="scene.js"></script>
+  <!-- 再載入 p5.js 主程式與介面控制 -->
+  <script src="sketch.js"></script>
+</body>
+</html>
